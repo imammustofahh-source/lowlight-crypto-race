@@ -162,6 +162,7 @@ class PredictedDesk:
         body = None
         headers = {
             "Authorization": f"Bearer {self._api_key}",
+            "User-Agent": "mf-race/1.0",
             "Accept": "application/json",
         }
         if payload is not None:
